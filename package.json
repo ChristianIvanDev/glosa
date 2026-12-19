@@ -1,0 +1,33 @@
+{
+  "name": "glosa",
+  "private": true,
+  "license": "MIT",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Validador del archivo de pedimentos (archivo M): revisa cada registro contra los lineamientos VOCE-SAAI M3 y los catálogos del Anexo 22, en el navegador.",
+  "scripts": {
+    "motor": "node scripts/motor.mjs",
+    "dev": "npm run motor && vite",
+    "build": "npm run motor && tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "npm run motor && vitest run",
+    "test:go": "cd motor && go test ./...",
+    "typecheck": "npm run motor && tsc -b",
+    "capturas": "node scripts/capturas.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.6.3",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

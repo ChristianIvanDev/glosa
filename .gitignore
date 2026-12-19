@@ -1,0 +1,11 @@
+node_modules
+dist
+*.log
+.DS_Store
+*.tsbuildinfo
+.salida/
+.env*
+!.env.example
+# Se compilan con npm run motor
+public/motor/
+src/motor/wasm_exec.js
