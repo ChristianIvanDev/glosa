@@ -1,0 +1,1538 @@
+{
+ "fuente": "Anexo 22 de las RGCE para 2026, compilado a la Tercera Modificación (DOF 23 nov 2026)",
+ "notas": {
+  "aduanasSinSeccion": [
+   "17 Puerto el Mezquital, Matamoros, Tamaulipas",
+   "17 Aeropuerto Internacional General Servando Canales, Matamoros, Tamaulipas",
+   "24 Estación Sánchez, Nuevo Laredo, Tamaulipas",
+   "24 Aeropuerto Internacional de Nuevo Laredo “Quetzalcóatl”, Nuevo Laredo, Tamaulipas",
+   "27 Río Escondido, Nava, Coahuila de Zaragoza",
+   "37 Aeropuerto Internacional de Tapachula, Tapachula, Chiapas",
+   "40 Mesa de Otay, Tijuana, Baja California",
+   "40 Cruce Fronterizo El Chaparral, Tijuana, Baja California",
+   "40 Cruce Fronterizo Puerta México Este, Tijuana, Baja California",
+   "81 Aeropuerto Internacional General Pedro José Méndez, Victoria, Tamaulipas",
+   "83 Cruce Fronterizo Nuevo Orizaba-Ingenieros, Benemérito de las Américas, Chiapas"
+  ],
+  "identificadoresSinNivel": []
+ },
+ "aduanas": {
+  "010": "Acapulco, Acapulco de Juárez, Guerrero",
+  "012": "Aeropuerto Internacional General Juan N. Álvarez, Acapulco, Guerrero",
+  "020": "Agua Prieta, Agua Prieta, Sonora",
+  "050": "Subteniente López, Subteniente López, Quintana Roo",
+  "051": "Subteniente López II “Chactemal”, Othón P. Blanco, Chetumal, Quintana Roo",
+  "060": "Ciudad del Carmen, Ciudad del Carmen, Campeche",
+  "063": "Seybaplaya, Seybaplaya, Campeche",
+  "070": "Ciudad Juárez, Juárez, Chihuahua",
+  "071": "Puente Internacional Zaragoza Isleta, Juárez, Chihuahua",
+  "072": "San Jerónimo-Santa Teresa, Juárez, Chihuahua",
+  "073": "Aeropuerto Internacional Abraham González, Juárez, Chihuahua",
+  "074": "Guadalupe-Tornillo, Guadalupe, Chihuahua",
+  "080": "Coatzacoalcos, Coatzacoalcos, Veracruz",
+  "110": "Ensenada, Ensenada, Baja California",
+  "120": "Guaymas, Guaymas, Sonora",
+  "121": "Aeropuerto Internacional General Ignacio Pesqueira García, Hermosillo, Sonora",
+  "123": "Ciudad Obregón Adyacente al Aeropuerto de Ciudad Obregón, Cajeme, Sonora",
+  "140": "La Paz, La Paz, Baja California Sur",
+  "142": "San José del Cabo, Los Cabos, Baja California Sur",
+  "143": "Cabo San Lucas, Los Cabos, Baja California Sur",
+  "144": "Santa Rosalía, Mulegé, Baja California Sur",
+  "145": "Loreto, Loreto, Baja California Sur",
+  "147": "Pichilingue, La Paz, Baja California Sur",
+  "160": "Manzanillo, Manzanillo, Colima",
+  "161": "Armería, Armería, Colima",
+  "170": "Matamoros, Matamoros, Tamaulipas",
+  "171": "Lucio Blanco-Los Indios, Matamoros, Tamaulipas",
+  "172": "Ferroviaria de Matamoros, Matamoros, Tamaulipas",
+  "180": "Mazatlán, Mazatlán, Sinaloa",
+  "183": "Topolobampo, Ahome, Sinaloa",
+  "184": "Aeropuerto Internacional de Culiacán, Culiacán, Sinaloa",
+  "190": "Mexicali, Mexicali, Baja California",
+  "192": "Los Algodones, Mexicali, Baja California",
+  "193": "San Felipe, San Felipe, Baja California",
+  "200": "México, Ciudad de México",
+  "202": "Importación y Exportación de Contenedores, Alcaldía Azcapotzalco, Ciudad de México",
+  "220": "Naco, Naco, Sonora",
+  "230": "Nogales, Nogales, Sonora",
+  "231": "Sásabe, Sáric, Sonora",
+  "240": "Nuevo Laredo, Nuevo Laredo, Tamaulipas",
+  "250": "Ojinaga, Ojinaga, Chihuahua",
+  "260": "Puerto Palomas, Puerto Palomas, Chihuahua",
+  "270": "Piedras Negras, Piedras Negras, Coahuila de Zaragoza",
+  "271": "Aeropuerto Internacional Plan de Guadalupe, Ramos Arizpe, Coahuila de Zaragoza",
+  "280": "Progreso, Progreso, Yucatán",
+  "282": "Aeropuerto Internacional Lic. Manuel Crescencio Rejón, Mérida, Yucatán",
+  "300": "Ciudad Reynosa, Reynosa, Tamaulipas",
+  "302": "Las Flores, Río Bravo, Tamaulipas",
+  "304": "Aeropuerto Internacional General. Lucio Blanco, Reynosa, Tamaulipas",
+  "305": "Río Bravo-Donna, Río Bravo, Tamaulipas",
+  "306": "Anzaldúas, Reynosa, Tamaulipas",
+  "310": "Salina Cruz, Salina Cruz, Oaxaca",
+  "311": "Aeropuerto Internacional de Oaxaca, Santa Cruz Xoxocotlán, Oaxaca",
+  "330": "San Luis Río Colorado, San Luis Río Colorado, Sonora",
+  "340": "Ciudad Miguel Alemán, Miguel Alemán, Tamaulipas",
+  "342": "Guerrero, Guerrero, Tamaulipas",
+  "370": "Ciudad Hidalgo, Ciudad Hidalgo, Chiapas",
+  "372": "Ciudad Talismán, Tuxtla Chico, Chiapas",
+  "375": "Puerto Chiapas, Tapachula, Chiapas",
+  "376": "Ciudad Cuauhtémoc, Frontera Comalapa, Chiapas",
+  "380": "Tampico, Tampico, Tamaulipas",
+  "390": "Tecate, Tecate, Baja California",
+  "400": "Tijuana, Tijuana, Baja California",
+  "402": "Aeropuerto Internacional denominado Abelardo L. Rodríguez, Tijuana, Baja California",
+  "420": "Tuxpan, Tuxpan de Rodríguez Cano, Veracruz",
+  "421": "Tuxpan, Tuxpan, Veracruz",
+  "430": "Veracruz, Veracruz, Veracruz",
+  "432": "Aeropuerto Internacional General Heriberto Jara Corona, Veracruz, Veracruz",
+  "440": "Ciudad Acuña, Ciudad Acuña, Coahuila de Zaragoza",
+  "460": "Torreón, Torreón, Coahuila de Zaragoza",
+  "462": "Gómez Palácio, Gómez Palácio, Durango",
+  "463": "Aeropuerto Internacional General Guadalupe Victoria, Durango, Durango",
+  "461": "Aeropuerto Internacional de Torreón “Francisco Sarabia”, Coahuila de Zaragoza",
+  "470": "Aeropuerto Internacional de la Ciudad de México",
+  "471": "Satélite, para importación y exportación por vía aérea, Aeropuerto Internacional “Benito Juárez” de la Ciudad de México",
+  "472": "Centro Postal Mecanizado, por vía postal y por tráfico aéreo, Aeropuerto Internacional “Benito Juárez” de la Ciudad de México",
+  "480": "Guadalajara, Tlajomulco de Zúñiga, Jalisco",
+  "481": "Puerto Vallarta, Puerto Vallarta, Jalisco",
+  "500": "Sonoyta, Sonoyta, Sonora",
+  "501": "San Emeterio, General Plutarco Elías Calles, Sonora",
+  "510": "Lázaro Cárdenas, Lázaro Cárdenas, Michoacán",
+  "511": "Aeropuerto Internacional Ixtapa-Zihuatanejo, Zihuatanejo de Azueta, Guerrero",
+  "520": "Monterrey, General Mariano Escobedo, Nuevo León",
+  "521": "Aeropuerto Internacional General Mariano Escobedo, Apodaca, Nuevo León",
+  "523": "Salinas Victoria A (terminal ferroviaria), Salinas Victoria, Nuevo León",
+  "524": "General Escobedo, General Escobedo, Nuevo León",
+  "525": "Salinas Victoria B (Interpuerto), Salinas Victoria, Nuevo León",
+  "530": "Cancún, Cancún, Quintana Roo",
+  "532": "Aeropuerto Internacional de Cozumel, Cozumel, Quintana Roo",
+  "533": "Puerto Morelos, Puerto Morelos, Quintana Roo",
+  "534": "Aeropuerto Internacional de Tulum, Felipe Carrillo Puerto, Felipe Carrillo Puerto, Quintana Roo",
+  "640": "Querétaro, El Marques y Colón, Querétaro",
+  "647": "Hidalgo, Atotonilco de Tula, Hidalgo",
+  "650": "Toluca, Toluca, Estado de México",
+  "651": "San Cayetano Morelos, Toluca, Estado de México",
+  "670": "Chihuahua, Chihuahua, Chihuahua",
+  "672": "Aeropuerto Internacional General Roberto Fierro Villalobos, Chihuahua, Chihuahua",
+  "730": "Aguascalientes, San Francisco de los Romo, Aguascalientes",
+  "731": "Parque Multimodal Interpuerto, San Luis Potosí, San Luis Potosí",
+  "733": "Aeropuerto Internacional Ponciano Arriaga, Soledad de Graciano Sánchez, San Luis Potosí",
+  "732": "Aeropuerto Internacional General Leobardo C. Ruiz, en Calera, Zacatecas",
+  "734": "La Pila-Villa, Villa de Reyes, San Luis Potosí",
+  "735": "Aeropuerto Internacional Lic. Jesús Terán Peredo, Aguascalientes, Aguascalientes",
+  "750": "Puebla, Heroica Puebla de Zaragoza, Puebla",
+  "751": "Cuernavaca, Jiutepec, Morelos",
+  "754": "Aeropuerto Internacional Hermanos Serdán, Huejotzingo, Puebla",
+  "800": "Colombia, Colombia, Nuevo León",
+  "810": "Altamira, Altamira, Tamaulipas",
+  "820": "Ciudad Camargo, Camargo, Tamaulipas",
+  "830": "Dos Bocas, Paraíso, Tabasco",
+  "831": "Aeropuerto Internacional C.P.A. Carlos Rovirosa Pérez, Ciudad de Villahermosa, Centro, Tabasco",
+  "834": "El Ceibo, Tenosique, Tabasco",
+  "840": "Guanajuato, Silao de la Victoria, Guanajuato",
+  "841": "Celaya, Celaya, Guanajuato",
+  "842": "Aeropuerto Internacional de Guanajuato, Silao de la Victoria, Guanajuato",
+  "850": "Aeropuerto Internacional Felipe Ángeles, Santa Lucía, Zumpango, Estado de México"
+ },
+ "clavesPedimento": {
+  "A3": "Regularización de mercancías (importación definitiva)",
+  "C1": "Importación definitiva a la franja fronteriza norte y región fronteriza al amparo del Decreto de la Franja o Región Fronteriza",
+  "D1": "Retorno por sustitución",
+  "GC": "Global complementario",
+  "K1": "Desistimiento de régimen y retorno de mercancías por devolución",
+  "L1": "Pequeña importación definitiva. Pequeña exportación definitiva",
+  "P1": "Reexpedición de mercancías de franja fronteriza o región fronteriza al interior del país",
+  "S2": "Importación y exportación de mercancías para retornar en su mismo estado (artículo 86 de la Ley)",
+  "T1": "Importación y exportación por empresas de mensajería y paquetería",
+  "VF": "Importación definitiva de vehículos usados a la franja o región fronteriza norte",
+  "VU": "Importación definitiva de vehículos usados",
+  "G9": "Transferencia de mercancías de recinto fiscalizado estratégico no colindante con la aduana (retiro virtual para importación definitiva por residentes en territorio nacional)",
+  "V1": "Transferencias de mercancías (importación temporal virtual; introducción virtual a depósito fiscal o a recinto fiscalizado estratégico; retorno virtual; exportación virtual de proveedores nacionales)",
+  "V2": "Transferencias de mercancías importadas con cuenta aduanera (exportación e importación virtual)",
+  "V5": "Transferencias de mercancías de empresas certificadas (retorno virtual para importación definitiva)",
+  "V6": "Transferencias de mercancías sujetas a cupo (importación definitiva y retorno virtual)",
+  "V7": "Transferencias del sector azucarero (exportación virtual e importación temporal virtual)",
+  "V9": "Transferencias de mercancías por donación (importación definitiva y retorno virtual)",
+  "VD": "Virtuales diversos",
+  "AD": "Importación temporal de mercancías destinadas a convenciones y congresos internacionales (artículo 106, fracción III, inciso a) de la Ley)",
+  "AJ": "Importación y exportación temporal de envases de mercancías (artículos 106, fracción II, inciso b) y 116, fracción II, inciso a) de la Ley)",
+  "BA": "Importación y exportación temporal de bienes para ser retornados en su mismo estado. (artículo 106, fracciones II, inciso a), III, primer párrafo y IV, inciso b) de la Ley)",
+  "BB": "Exportación, importación y retornos virtuales",
+  "BM": "Exportación temporal de mercancías para su transformación, elaboración o reparación (artículo 117 de la Ley)",
+  "BO": "Exportación temporal para reparación o sustitución y retorno al país (IMMEX, RFE u Operador Económico Autorizado",
+  "BP": "Importación y exportación temporal de muestras o muestrarios (artículos 106, fracción II, inciso d) y 116, fracción II, inciso c) de la Ley)",
+  "BR": "Exportación temporal y retorno de mercancías fungibles",
+  "H1": "Retorno de mercancías en su mismo estado",
+  "H8": "Retorno de envases",
+  "I1": "Importación, exportación y retorno de mercancías elaboradas, transformadas o reparadas",
+  "F4": "Cambio de régimen de insumos o de mercancía exportada temporalmente",
+  "F5": "Cambio de régimen de mercancías de importación temporal a definitiva",
+  "IN": "Importación temporal de bienes que serán sujetos a transformación, elaboración o reparación (IMMEX)",
+  "AF": "Importación temporal de bienes de activo fijo (IMMEX)",
+  "RT": "Retorno de mercancías (IMMEX)",
+  "A4": "Introducción para depósito fiscal (AGD)",
+  "E1": "Extracción de depósito fiscal de bienes que serán sujetos a transformación, elaboración o reparación (AGD)",
+  "E2": "Extracción de depósito fiscal de bienes de activo fijo (AGD)",
+  "G1": "Extracción de depósito fiscal (AGD)",
+  "C3": "Extracción de depósito fiscal de franja o región fronteriza (AGD)",
+  "K2": "Extracción de depósito fiscal por desistimiento o transferencias (AGD)",
+  "A5": "Introducción a depósito fiscal en local autorizado",
+  "E3": "Extracción de depósito fiscal en local autorizado (insumos)",
+  "E4": "Extracción de depósito fiscal en local autorizado (activo fijo)",
+  "G2": "Extracción de depósito fiscal en local autorizado para su importación definitiva",
+  "K3": "Extracción de depósito fiscal en local autorizado para retorno o transferencia",
+  "F2": "Introducción a depósito fiscal (IA)",
+  "F3": "Extracción de depósito fiscal (IA)",
+  "V3": "Extracción de depósito fiscal de bienes para su retorno o exportación virtual (IA)",
+  "V4": "Retorno virtual derivado de la constancia de transferencia de mercancías (IA)",
+  "F8": "Introducción y extracción de depósito fiscal de mercancías nacionales o nacionalizadas en tiendas libres de impuestos (Duty Free)",
+  "F9": "Introducción y extracción de depósito fiscal de mercancías extranjeras para exposición y venta de mercancías en tiendas libres de impuestos (Duty Free)",
+  "G6": "Informe de extracción de depósito fiscal de mercancías nacionales o nacionalizadas vendidas en tiendas libres de impuestos (Duty Free)",
+  "G7": "Informe de extracción de depósito fiscal de mercancías extranjeras vendidas en tiendas libres de impuestos (Duty Free)",
+  "V8": "Transferencia de mercancías en depósito fiscal para la exposición y venta de mercancías extranjeras, nacionales y nacionalizadas de tiendas libres de impuestos (Duty Free)",
+  "M1": "Introducción y exportación de insumos",
+  "M2": "Introducción y exportación de maquinaria y equipo",
+  "J3": "Retorno y exportación de insumos elaborados o transformados en recinto fiscalizado",
+  "G8": "Reincorporar al mercado nacional (RFE)",
+  "M3": "Introducción de mercancías (RFE)",
+  "M4": "Introducción de activo fijo (RFE)",
+  "M5": "Introducción de mercancía nacional o nacionalizada (RFE)",
+  "J4": "Retorno de mercancías extranjeras (RFE)",
+  "T3": "Tránsito interno",
+  "T6": "Tránsito internacional por territorio extranjero",
+  "T7": "Tránsito internacional por territorio nacional",
+  "T9": "Tránsito internacional de transmigrantes",
+  "R1": "Rectificación de pedimentos",
+  "CT": "Pedimento complementario",
+  "A1": "Importación o exportación definitiva",
+  "BC": "Importación y exportación temporal de mercancías destinadas a eventos culturales o deportivos e investigación (artículo 106, fracción III, incisos b) y f) de la Ley)",
+  "BD": "Importación y exportación temporal de equipo para filmación (artículos 106, fracción III, inciso c) y 116, fracción II inciso d) de la Ley)",
+  "BE": "Importación y exportación temporal de vehículos de prueba (artículo 106, fracción III, inciso d) de la Ley)",
+  "BF": "Exportación temporal de mercancías destinadas a exposiciones, convenciones o eventos culturales o deportivos (artículo 116, fracción III de la Ley)",
+  "BH": "Importación temporal de contenedores, aviones, helicópteros, embarcaciones y carros de ferrocarril (artículo 106, fracción VI, incisos a), b) y c) de la Ley)",
+  "BI": "Importación temporal (artículo 106, fracción III, inciso e) de la Ley)"
+ },
+ "mediosTransporte": {
+  "1": "Marítimo",
+  "2": "Ferroviario de doble estiba",
+  "3": "Carretero-Ferroviario",
+  "4": "Aéreo",
+  "5": "Postal",
+  "6": "Ferroviario",
+  "7": "Carretero",
+  "8": "Tubería",
+  "10": "Cables",
+  "11": "Ductos",
+  "12": "Peatonal",
+  "98": "No se declara medio de transporte por no haber presentación física de mercancías ante la aduana",
+  "99": "Otros"
+ },
+ "paises": {
+  "AFG": "Afganistán (Emirato Islámico de)",
+  "ALB": "Albania (República de)",
+  "DEU": "Alemania (República Federal de)",
+  "AND": "Andorra (Principado de)",
+  "AGO": "Angola (República de)",
+  "AIA": "Anguila",
+  "ATA": "Antártida",
+  "ATG": "Antigua y Barbuda (Comunidad Británica de Naciones)",
+  "ANT": "Antillas Neerlandesas(Territorio Holandés de Ultramar)",
+  "SAU": "Arabia Saudita (Reino de)",
+  "DZA": "Argelia (República Democrática y Popular de)",
+  "ARG": "Argentina (República)",
+  "ARM": "Armenia (República de)",
+  "ABW": "Aruba (Territorio Holandés de Ultramar)",
+  "AUS": "Australia (Comunidad de)",
+  "AUT": "Austria (República de)",
+  "AZE": "Azerbaiyán (República Azerbaiyán)",
+  "BHS": "Bahamas (Comunidad de las)",
+  "BHR": "Bahréin (Estado de)",
+  "BGD": "Bangladesh (República Popular de)",
+  "BRB": "Barbados (Comunidad Británica de Naciones)",
+  "BEL": "Bélgica (Reino de)",
+  "BLZ": "Belice",
+  "BEN": "Benín (República de)",
+  "BMU": "Bermudas",
+  "BES": "Bonaire, San Eustaquio y Saba",
+  "BLR": "Bielorrusia (República de)",
+  "BOL": "Bolivia (República de)",
+  "BIH": "Bosnia y Herzegovina",
+  "BWA": "Botswana (República de)",
+  "BRA": "Brasil (República Federativa de)",
+  "BRN": "Brunéi (Estado de) (Residencia de Paz)",
+  "BGR": "Bulgaria (República de)",
+  "BFA": "Burkina Faso",
+  "BDI": "Burundi (República de)",
+  "BTN": "Bután (Reino de)",
+  "CPV": "Cabo Verde (República de)",
+  "TCD": "Chad (República del)",
+  "CYM": "Caimán (Islas)",
+  "KHM": "Camboya (Reino de)",
+  "CMR": "Camerún (República de)",
+  "CAN": "Canadá",
+  "RKE": "Canal, Islas del (Islas Normandas)",
+  "CHL": "Chile (República de)",
+  "CHN": "China (República Popular)",
+  "CYP": "Chipre (República de)",
+  "CIA": "Ciudad del Vaticano (Estado de la)",
+  "CCK": "Cocos (Keeling, Islas Australianas)",
+  "COL": "Colombia (República de)",
+  "COM": "Comoras (Islas)",
+  "EMU": "Comunidad Europea",
+  "COG": "Congo (República del)",
+  "COK": "Cook (Islas)",
+  "PRK": "Corea (República Popular Democrática de) (Corea del Norte)",
+  "KOR": "Corea (República de) (Corea del Sur)",
+  "CIV": "Costa de Marfil (República de la)",
+  "CRI": "Costa Rica (República de)",
+  "HRV": "Croacia (República de)",
+  "CUB": "Cuba (República de)",
+  "CUR": "Curazao (Territorio Holandés de Ultramar)",
+  "DNK": "Dinamarca (Reino de)",
+  "DJI": "Djibouti (República de)",
+  "DMA": "Dominica (Comunidad de)",
+  "ECU": "Ecuador (República del)",
+  "EGY": "Egipto (República Árabe de)",
+  "SLV": "El Salvador (República de)",
+  "ARE": "Emiratos Árabes Unidos",
+  "ERI": "Eritrea (Estado de)",
+  "SVN": "Eslovenia (República de)",
+  "ESP": "España (Reino de)",
+  "DSM": "Estado Federado de Micronesia",
+  "USA": "Estados Unidos de América",
+  "EST": "Estonia (República de)",
+  "ETH": "Etiopía (República Democrática Federal)",
+  "FJI": "Fidji (República de)",
+  "PHL": "Filipinas (República de las)",
+  "FIN": "Finlandia (República de)",
+  "FRA": "Francia (República Francesa)",
+  "GZA": "Franja de Gaza",
+  "GAB": "Gabonesa (República)",
+  "GMB": "Gambia (República de la)",
+  "GEO": "Georgia (República de)",
+  "SGS": "Georgia del Sur e Islas Sandwich del Sur",
+  "GHA": "Ghana (República de)",
+  "GIB": "Gibraltar (R.U.)",
+  "GRD": "Granada",
+  "GRC": "Grecia (República Helénica)",
+  "GRL": "Groenlandia (Dinamarca)",
+  "GLP": "Guadalupe (Departamento de)",
+  "GUM": "Guam (E.U.A.)",
+  "GTM": "Guatemala (República de)",
+  "GGY": "Guernsey",
+  "GNB": "Guinea-Bissau (República de)",
+  "GNQ": "Guinea Ecuatorial (República de)",
+  "GIN": "Guinea (República de)",
+  "GUF": "Guyana Francesa",
+  "GUY": "Guyana (República Cooperativa de)",
+  "HTI": "Haití (República de)",
+  "HND": "Honduras (República de)",
+  "HKG": "Hong Kong (Región Administrativa Especial de la República)",
+  "HUN": "Hungría (República de)",
+  "IND": "India (República de)",
+  "IDN": "Indonesia (República de)",
+  "IRQ": "Irak (República de)",
+  "IRN": "Irán (República Islámica del)",
+  "IRL": "Irlanda (República de)",
+  "ISL": "Islandia (República de)",
+  "ALA": "Islas Aland",
+  "BVT": "Isla Bouvet",
+  "IMN": "Isla de Man",
+  "FRO": "Isla Feroe (Las)",
+  "LHM": "Islas Heard y Mcdonald",
+  "FLK": "Islas Malvinas (R.U.)",
+  "MNP": "Islas Marianas Septentrionales",
+  "MHL": "Islas Marshall",
+  "SLB": "Islas Salomón (Comunidad Británica de Naciones)",
+  "SJM": "Islas Svalbard y Jan Mayen (Noruega)",
+  "TKL": "Islas Tokelau",
+  "WLF": "Islas Wallis y Futuna",
+  "ISR": "Israel (Estado de)",
+  "ITA": "Italia (República Italiana)",
+  "JAM": "Jamaica",
+  "JPN": "Japón",
+  "JEY": "Jersey",
+  "JOR": "Jordania (Reino Hachemita de)",
+  "KAZ": "Kazakhstan (República de)",
+  "KEN": "Kenya (República de)",
+  "KIR": "Kiribati (República de)",
+  "KWT": "Kuwait (Estado de)",
+  "KGZ": "Kyrgyzstan (República Kirgyzia)",
+  "LSO": "Lesotho (Reino de)",
+  "LVA": "Letonia (República de)",
+  "LBN": "Líbano (República de)",
+  "LBR": "Liberia (República de)",
+  "LBY": "Libia (Jamahiriya Libia Árabe Popular Socialista)",
+  "LIE": "Liechtenstein (Principado de)",
+  "LTU": "Lituania (República de)",
+  "LUX": "Luxemburgo (Gran Ducado de)",
+  "MAC": "Macao",
+  "MKD": "Macedonia (Antigua República Yugoslava de)",
+  "MDG": "Madagascar (República de)",
+  "MYS": "Malasia",
+  "MWI": "Malawi (República de)",
+  "MDV": "Maldivas (República de)",
+  "MLI": "Malí (República de)",
+  "MLT": "Malta (República de)",
+  "MAR": "Marruecos (Reino de)",
+  "MTQ": "Martinica (Departamento de) (Francia)",
+  "MUS": "Mauricio (República de)",
+  "MRT": "Mauritania (República Islámica de)",
+  "MYT": "Mayotte",
+  "MEX": "México (Estados Unidos Mexicanos)",
+  "MDA": "Moldavia (República de)",
+  "MCO": "Mónaco (Principado de)",
+  "MNG": "Mongolia",
+  "MSR": "Monserrat (Isla)",
+  "MNE": "Montenegro",
+  "MOZ": "Mozambique (República de)",
+  "MMR": "Myanmar (Unión de)",
+  "NAM": "Namibia (República de)",
+  "NRU": "Nauru",
+  "CXI": "Navidad (Christmas) (Islas)",
+  "NPL": "Nepal (Reino de)",
+  "NIC": "Nicaragua (República de)",
+  "NER": "Niger (República de)",
+  "NGA": "Nigeria (República Federal de)",
+  "NIU": "Nive (Isla)",
+  "NFK": "Norfolk (Isla)",
+  "NOR": "Noruega (Reino de)",
+  "NCL": "Nueva Caledonia (Territorio Frances de Ultramar)",
+  "NZL": "Nueva Zelanda",
+  "OMN": "Omán (Sultanato de)",
+  "PIK": "Pacífico, Islas del (Admón. E.U.A.)",
+  "ZYA": "Países Bajos (Reino de los) (Holanda)",
+  "KCD": "Países no declarados",
+  "PAK": "Pakistán (República Islámica de)",
+  "PLW": "Palau (República de)",
+  "PSE": "Palestina",
+  "PAN": "Panamá (República de)",
+  "PNG": "Papúa Nueva Guinea (Estado Independiente de)",
+  "PRY": "Paraguay (República del)",
+  "PER": "Perú (República del)",
+  "PCN": "Pitcairns (Islas Dependencia Británica)",
+  "PYF": "Polinesia Francesa",
+  "POL": "Polonia (República de)",
+  "PRT": "Portugal (República Portuguesa)",
+  "PRI": "Puerto Rico (Estado Libre Asociado de la Comunidad de)",
+  "QAT": "Qatar (Estado de)",
+  "GBR": "Reino Unido de la Gran Bretaña e Irlanda del Norte",
+  "CZE": "República Checa",
+  "CAF": "República Centroafricana",
+  "LAO": "República Democrática Popular Laos",
+  "SRB": "República de Serbia",
+  "DOM": "República Dominicana",
+  "SVK": "República Eslovaca",
+  "COD": "República Popular del Congo",
+  "RWA": "República Ruandesa",
+  "REU": "Reunión (Departamento de la) (Francia)",
+  "ROM": "Rumania",
+  "RUS": "Rusia (Federación Rusa)",
+  "ESH": "Sahara Occidental (República Árabe Saharavi Democrática)",
+  "WSM": "Samoa (Estado Independiente de)",
+  "ASM": "Samoa Americana",
+  "BLM": "San Bartolomé",
+  "KNA": "San Cristóbal y Nieves (Federación de) (San Kitts-Nevis)",
+  "SMR": "San Marino (Serenísima República de)",
+  "MAF": "San Martín (Parte Francesa)",
+  "SPM": "San Pedro y Miquelón",
+  "VCT": "San Vicente y las Granadinas",
+  "SHN": "Santa Elena",
+  "LCA": "Santa Lucía",
+  "STP": "Santo Tomé y Príncipe (República Democrática de)",
+  "SEN": "Senegal (República del)",
+  "SYC": "Seychelles (República de las)",
+  "SLE": "Sierra Leona (República de)",
+  "SGP": "Singapur (República de)",
+  "SXM": "Sint Maarten (Parte Holandesa)",
+  "SYR": "Siria (República Árabe)",
+  "SOM": "Somalia",
+  "LKA": "Sri Lanka (República Democrática Socialista de)",
+  "ZAF": "Sudáfrica (República de)",
+  "SDN": "Sudán (República del)",
+  "SSD": "Sudán del Sur",
+  "SWE": "Suecia (Reino de)",
+  "CHE": "Suiza (Confederación)",
+  "SUR": "Surinam (República de)",
+  "SWZ": "Swazilandia (Reino de)",
+  "TJK": "Tadjikistan (República de)",
+  "THA": "Tailandia (Reino de)",
+  "TWN": "Taiwán (República de China)",
+  "TZA": "Tanzania (República Unida de)",
+  "XCH": "Territorios Británicos del Océano Índico",
+  "FXA": "Territorios Franceses, Australes y Antárticos",
+  "TMP": "Timor Oriental",
+  "TGO": "Togo (República Togolesa)",
+  "TON": "Tonga (Reino de)",
+  "TTO": "Trinidad y Tobago (República de)",
+  "TUN": "Túnez (República de)",
+  "TCA": "Turcas y Caicos (Islas)",
+  "TKM": "Turkmenistan (República de)",
+  "TUR": "Turquía (República de)",
+  "TUV": "Tuvalu (Comunidad Británica de Naciones)",
+  "UKR": "Ucrania",
+  "UGA": "Uganda (República de)",
+  "URY": "Uruguay (República Oriental del)",
+  "UZB": "Uzbejistan (República de)",
+  "VUT": "Vanuatu",
+  "VEN": "Venezuela (República de)",
+  "VNM": "Vietnam (República Socialista de)",
+  "VGB": "Vírgenes. Islas (Británicas)",
+  "VIR": "Vírgenes. Islas (Norteamericanas)",
+  "YEM": "Yemen (República de)",
+  "ZMB": "Zambia (República de)",
+  "ZWE": "Zimbabwe (República de)",
+  "PTY": "Zona del Canal de Panamá",
+  "RUH": "Zona Neutral Iraq-Arabia Saudita"
+ },
+ "monedas": {
+  "XOF": "Franco (África Central)",
+  "ALL": "Lek (Albania)",
+  "EUR": "Euro (Alemania)",
+  "ANG": "Florín (Antillas Holan)",
+  "SAR": "Riyal (Arabia Saudita)",
+  "DZD": "Dinar (Argelia)",
+  "ARP": "Peso (Argentina)",
+  "AUD": "Dólar (Australia)",
+  "BSD": "Dólar (Bahamas)",
+  "BHD": "Dinar (Bahréin)",
+  "BBD": "Dólar (Barbados)",
+  "BZD": "Dólar (Belice)",
+  "BMD": "Dólar (Bermuda)",
+  "BOP": "Boliviano (Bolivia)",
+  "BRC": "Real (Brasil)",
+  "BGL": "Lev (Bulgaria)",
+  "CAD": "Dólar (Canadá)",
+  "CLP": "Peso (Chile)",
+  "CNY": "Yuan continental",
+  "CNE": "Yuan extracontinental",
+  "COP": "Peso (Colombia)",
+  "KPW": "Won (Corea del Norte)",
+  "KRW": "Won (Corea del Sur)",
+  "CRC": "Colón (Costa Rica)",
+  "CUP": "Peso (Cuba)",
+  "HRK": "Kuna (Croacia (República de))",
+  "DKK": "Corona (Dinamarca)",
+  "ECS": "Dólar (Ecuador)",
+  "EGP": "Libra (Egipto)",
+  "SVC": "Colón (El Salvador)",
+  "AED": "Dirham (Emiratos Árabes Unidos)",
+  "ETB": "Birr (Etiopía)",
+  "USD": "Dólar (E.U.A)",
+  "RUR": "Rublo (Fed. Rusa)",
+  "FJD": "Dólar (Fidji)",
+  "PHP": "Peso (Filipinas)",
+  "GHC": "Cedi (Ghana)",
+  "STG": "Libra esterlina (Gran Bretaña)",
+  "GTO": "Quetzal (Guatemala)",
+  "GYD": "Dólar (Guyana)",
+  "HTG": "Gourde (Haití)",
+  "HNL": "Lempira (Honduras)",
+  "HKD": "Dólar (Hong Kong)",
+  "HUF": "Forín (Hungría)",
+  "INR": "Rupia (India)",
+  "IDR": "Rupia (Indonesia)",
+  "IQD": "Dinar (Irak)",
+  "IRR": "Riyal (Irán)",
+  "ISK": "Corona (Islandia)",
+  "ILS": "Shekel (Israel)",
+  "JMD": "Dólar (Jamaica)",
+  "JPY": "Yen (Japón)",
+  "JOD": "Dinar (Jordania)",
+  "KES": "Chelín (Kenya)",
+  "KWD": "Dinar (Kuwait)",
+  "LBP": "Libra (Libano)",
+  "LYD": "Dinar (Libia)",
+  "LTT": "Litas (Lituania)",
+  "MYR": "Ringgit (Malasia)",
+  "MAD": "Dirham (Marruecos)",
+  "MXP": "Peso (México)",
+  "NIC": "Córdoba (Nicaragua)",
+  "NGN": "Naira (Nigeria (Fed))",
+  "NOK": "Corona (Noruega)",
+  "NZD": "Dólar (Nueva Zelanda)",
+  "PKR": "Rupia (Pakistán)",
+  "PAB": "Balboa (Panamá)",
+  "PYG": "Guaraní (Paraguay)",
+  "PES": "N. Sol (Perú)",
+  "PLZ": "Zloty (Polonia)",
+  "CSK": "Corona (República Checa)",
+  "ZRZ": "Franco (República Democrática del Congo)",
+  "RSD": "Dinar (República de Serbia)",
+  "DOP": "Peso (República Dominicana)",
+  "ROL": "Leu (Rumania)",
+  "SGD": "Dólar (Singapur)",
+  "SYP": "Libra (Siria)",
+  "LKR": "Rupia (Sri-Lanka)",
+  "SEK": "Corona (Suecia)",
+  "CHF": "Franco (Suiza)",
+  "SRG": "Dólar (Surinam)",
+  "THB": "Baht (Tailandia)",
+  "TWD": "Nuevo dólar (Taiwán)",
+  "TZS": "Chelín (Tanzania)",
+  "TTD": "Dólar (Trinidad y Tobago)",
+  "TRL": "Lira (Turquía)",
+  "UAK": "Hryvna (Ucrania)",
+  "ZAR": "Rand (Unión Sudafricana)",
+  "UYP": "Peso (Uruguay)",
+  "VEB": "Bolívar fuerte (Venezuela)",
+  "VND": "Dong (Vietnam)",
+  "YDD": "Rial (Yemen (Dem. Pop.))",
+  "YUD": "Dinar (Yugoslavia)",
+  "XXX": "Otras monedas (Los demás países)"
+ },
+ "unidades": {
+  "1": "Kilo",
+  "2": "Gramo",
+  "3": "Metro lineal",
+  "4": "Metro cuadrado",
+  "5": "Metro cúbico",
+  "6": "Pieza",
+  "7": "Cabeza",
+  "8": "Litro",
+  "9": "Par",
+  "10": "Kilowatt",
+  "11": "Millar",
+  "12": "Juego",
+  "13": "Kilowatt/Hora",
+  "14": "Tonelada",
+  "15": "Barril",
+  "16": "Gramo neto",
+  "17": "Decenas",
+  "18": "Cientos",
+  "19": "Docenas",
+  "20": "Caja",
+  "21": "Botella",
+  "22": "Carat"
+ },
+ "identificadores": {
+  "AC": {
+   "nombre": "Almacén general de depósito certificado",
+   "niveles": "G"
+  },
+  "AE": {
+   "nombre": "Empresa de comercio exterior",
+   "niveles": "G"
+  },
+  "AF": {
+   "nombre": "Activo fijo",
+   "niveles": "G"
+  },
+  "AG": {
+   "nombre": "Almacén general de depósito fiscal",
+   "niveles": "G"
+  },
+  "AI": {
+   "nombre": "Operaciones de comercio exterior con amparo",
+   "niveles": "G"
+  },
+  "AR": {
+   "nombre": "Consulta arancelaria",
+   "niveles": "P"
+  },
+  "AT": {
+   "nombre": "Aviso de tránsito",
+   "niveles": "G"
+  },
+  "AV": {
+   "nombre": "Aviso electrónico de importación y exportación",
+   "niveles": "G"
+  },
+  "A3": {
+   "nombre": "Regularización de mercancías (importación definitiva)",
+   "niveles": "G"
+  },
+  "CA": {
+   "nombre": "Candado electrónico",
+   "niveles": "G"
+  },
+  "CC": {
+   "nombre": "Carta de cupo",
+   "niveles": "G"
+  },
+  "CD": {
+   "nombre": "Certificado con dispensa temporal",
+   "niveles": "P"
+  },
+  "CE": {
+   "nombre": "Certificado de elegibilidad",
+   "niveles": "P"
+  },
+  "CF": {
+   "nombre": "Registro ante la Secretaría de Economía de empresas ubicadas en la franja o región fronteriza",
+   "niveles": "GP"
+  },
+  "CI": {
+   "nombre": "Certificación en materia de IVA e IEPS",
+   "niveles": "G"
+  },
+  "CR": {
+   "nombre": "Recinto fiscalizado",
+   "niveles": "G"
+  },
+  "CS": {
+   "nombre": "Copia simple",
+   "niveles": "G"
+  },
+  "DD": {
+   "nombre": "Despacho a domicilio a la exportación",
+   "niveles": "G"
+  },
+  "DE": {
+   "nombre": "Desperdicios",
+   "niveles": "G"
+  },
+  "DH": {
+   "nombre": "Datos de importación de hidrocarburos",
+   "niveles": "P"
+  },
+  "DI": {
+   "nombre": "Documento de incrementable (CFDI o documento equivalente)",
+   "niveles": "G"
+  },
+  "DN": {
+   "nombre": "Donación por parte de las empresas con programa IMMEX",
+   "niveles": "G"
+  },
+  "DP": {
+   "nombre": "Introducción y extracción de depósito fiscal para exposición y venta de artículos promocionales",
+   "niveles": "P"
+  },
+  "DR": {
+   "nombre": "Rectificación por discrepancia documental",
+   "niveles": "P"
+  },
+  "DS": {
+   "nombre": "Destrucción de mercancías en depósito fiscal para la exposición y venta",
+   "niveles": "P"
+  },
+  "DT": {
+   "nombre": "Operaciones sujetas al artículo 2.5 del T-MEC",
+   "niveles": "P"
+  },
+  "DV": {
+   "nombre": "Venta de mercancías a misiones diplomáticas y consulares cuando cuente con franquicia diplomática",
+   "niveles": "P"
+  },
+  "EA": {
+   "nombre": "Excepción de aviso automático de importación/exportación",
+   "niveles": "P"
+  },
+  "EB": {
+   "nombre": "Envases y empaques",
+   "niveles": "P"
+  },
+  "EC": {
+   "nombre": "Excepción de pago de cuota compensatoria",
+   "niveles": "P"
+  },
+  "ED": {
+   "nombre": "Documento digitalizado",
+   "niveles": "G"
+  },
+  "EF": {
+   "nombre": "Estímulo fiscal",
+   "niveles": "P"
+  },
+  "EP": {
+   "nombre": "Declaración de CURP",
+   "niveles": "GP"
+  },
+  "ES": {
+   "nombre": "Estado de la mercancía",
+   "niveles": "P"
+  },
+  "EX": {
+   "nombre": "Exención de cuenta aduanera de garantía",
+   "niveles": "P"
+  },
+  "FC": {
+   "nombre": "Fracción correlacionada",
+   "niveles": "P"
+  },
+  "FI": {
+   "nombre": "Factor de actualización con índice nacional de precios al consumidor",
+   "niveles": "G"
+  },
+  "FR": {
+   "nombre": "Fecha que rige",
+   "niveles": "G"
+  },
+  "FT": {
+   "nombre": "Folio de trámite generado por la Ventanilla Digital",
+   "niveles": "G"
+  },
+  "FV": {
+   "nombre": "Factor de actualización con variación cambiaria",
+   "niveles": "G"
+  },
+  "F8": {
+   "nombre": "Depósito fiscal para exposición y venta (mercancías nacionales o nacionalizadas)",
+   "niveles": "G"
+  },
+  "GA": {
+   "nombre": "Cuenta aduanera de garantía",
+   "niveles": "P"
+  },
+  "GI": {
+   "nombre": "Garantía IMMEX",
+   "niveles": "P"
+  },
+  "GS": {
+   "nombre": "Exportación temporal y retorno de dispositivos electrónicos que establece la regla 3.7.33",
+   "niveles": "G"
+  },
+  "G9": {
+   "nombre": "Transferencia de mercancías que se retiran de un recinto fiscalizado estratégico no colindante con la aduana, para importación definitiva de residentes en territorio nacional",
+   "niveles": "G"
+  },
+  "HC": {
+   "nombre": "Operaciones del sector de hidrocarburos",
+   "niveles": "G"
+  },
+  "HI": {
+   "nombre": "Tipo de gasolina",
+   "niveles": "P"
+  },
+  "IA": {
+   "nombre": "Certificado de aprobación para producción de partes aeronáuticas",
+   "niveles": "P"
+  },
+  "IC": {
+   "nombre": "Empresa certificada",
+   "niveles": "G"
+  },
+  "ID": {
+   "nombre": "Importación definitiva de vehículos o en franquicia diplomática con autorización de la AGJ",
+   "niveles": "G"
+  },
+  "IF": {
+   "nombre": "Registro ante la Secretaría de Economía de empresas ubicadas en la región fronteriza de Chetumal",
+   "niveles": "GP"
+  },
+  "II": {
+   "nombre": "Inventario inicial de empresas denominadas Duty Free",
+   "niveles": "P"
+  },
+  "IM": {
+   "nombre": "Empresas con programa IMMEX",
+   "niveles": "G"
+  },
+  "IN": {
+   "nombre": "Incidencia",
+   "niveles": "P"
+  },
+  "IR": {
+   "nombre": "Recinto fiscalizado estratégico",
+   "niveles": "G"
+  },
+  "IS": {
+   "nombre": "Mercancías exentas de impuestos al comercio exterior",
+   "niveles": "P"
+  },
+  "J4": {
+   "nombre": "Retorno de mercancía de procedencia extranjera",
+   "niveles": "G"
+  },
+  "LD": {
+   "nombre": "Despacho por lugar distinto",
+   "niveles": "G"
+  },
+  "LP": {
+   "nombre": "Lista de escaso abasto",
+   "niveles": "P"
+  },
+  "LR": {
+   "nombre": "Importación por pequeños contribuyentes",
+   "niveles": "G"
+  },
+  "MA": {
+   "nombre": "Embalajes de madera",
+   "niveles": "P"
+  },
+  "MB": {
+   "nombre": "Marbetes y/o precintos",
+   "niveles": "P"
+  },
+  "MD": {
+   "nombre": "Menaje de diplomáticos",
+   "niveles": "G"
+  },
+  "ME": {
+   "nombre": "Material de ensamble",
+   "niveles": "P"
+  },
+  "MI": {
+   "nombre": "Importación definitiva de muestras amparadas bajo un protocolo de investigación",
+   "niveles": "G"
+  },
+  "MJ": {
+   "nombre": "Operaciones de empresas de mensajería y paquetería de mercancías no sujetas al pago de IGI e IVA",
+   "niveles": "G"
+  },
+  "MM": {
+   "nombre": "Importación definitiva de muestras y muestrarios",
+   "niveles": "P"
+  },
+  "MR": {
+   "nombre": "Registro para la toma de muestras, peligrosas o para las que se requiera de",
+   "niveles": "P"
+  },
+  "NR": {
+   "nombre": "Operación en la que las mercancías no ingresan a recinto fiscalizado",
+   "niveles": "G"
+  },
+  "NS": {
+   "nombre": "Excepción de inscripción en los padrones de importadores y exportadores sectoriales",
+   "niveles": "P"
+  },
+  "NT": {
+   "nombre": "Nota de Tratado",
+   "niveles": "P"
+  },
+  "NZ": {
+   "nombre": "Mercancía que no se ha beneficiado del “Sugar Re- Export Program” de los Estados Unidos de América",
+   "niveles": "P"
+  },
+  "OC": {
+   "nombre": "Operación tramitada en fase de contingencia",
+   "niveles": "G"
+  },
+  "OE": {
+   "nombre": "Operador Económico Autorizado",
+   "niveles": "G"
+  },
+  "OM": {
+   "nombre": "Mercancía originaria de México",
+   "niveles": "P"
+  },
+  "OV": {
+   "nombre": "Operación vulnerable",
+   "niveles": "P"
+  },
+  "PC": {
+   "nombre": "Pedimento consolidado",
+   "niveles": "G"
+  },
+  "PD": {
+   "nombre": "Parte II",
+   "niveles": "G"
+  },
+  "PG": {
+   "nombre": "Mercancía peligrosa",
+   "niveles": "P"
+  },
+  "PH": {
+   "nombre": "Pedimento electrónico simplificado",
+   "niveles": "G"
+  },
+  "PI": {
+   "nombre": "Inspección previa",
+   "niveles": "G"
+  },
+  "PL": {
+   "nombre": "Preliberación de mercancías",
+   "niveles": "G"
+  },
+  "PM": {
+   "nombre": "Presentación de la mercancía",
+   "niveles": "P"
+  },
+  "PO": {
+   "nombre": "Proveedor de origen",
+   "niveles": "P"
+  },
+  "PP": {
+   "nombre": "Programa de promoción sectorial",
+   "niveles": "G"
+  },
+  "PR": {
+   "nombre": "Proporción determinada",
+   "niveles": "P"
+  },
+  "PS": {
+   "nombre": "Sector autorizado al amparo de PROSEC",
+   "niveles": "P"
+  },
+  "PT": {
+   "nombre": "Exportación o retorno de producto terminado",
+   "niveles": "P"
+  },
+  "PV": {
+   "nombre": "Prueba de valor",
+   "niveles": "P"
+  },
+  "PZ": {
+   "nombre": "Ampliación del plazo para el retorno de mercancía",
+   "niveles": "G"
+  },
+  "RA": {
+   "nombre": "Retorno de racks",
+   "niveles": "P"
+  },
+  "RC": {
+   "nombre": "Consecutivo de CFDI, documentos equivalentes o remesas",
+   "niveles": "G"
+  },
+  "RD": {
+   "nombre": "Retorno a depósito fiscal de la industria automotriz de mercancía exportada en definitiva",
+   "niveles": "G"
+  },
+  "RF": {
+   "nombre": "Cuota compensatoria basada en precios de referencia",
+   "niveles": "P"
+  },
+  "RL": {
+   "nombre": "Responsable solidario",
+   "niveles": "G"
+  },
+  "RO": {
+   "nombre": "Revisión en origen por parte de empresas certificadas",
+   "niveles": "G"
+  },
+  "RP": {
+   "nombre": "Retorno de residuos peligrosos generados por empresas con programa IMMEX",
+   "niveles": "P"
+  },
+  "RQ": {
+   "nombre": "Importación definitiva de remolques, semirremolques y portacontenedores",
+   "niveles": "G"
+  },
+  "RT": {
+   "nombre": "Reexpedición por terceros",
+   "niveles": "G"
+  },
+  "RV": {
+   "nombre": "Regularización de vehículos usados",
+   "niveles": "G"
+  },
+  "SB": {
+   "nombre": "Importación de organismos genéticamente modificados",
+   "niveles": "P"
+  },
+  "SC": {
+   "nombre": "Excepción de pago de medida de transición",
+   "niveles": "P"
+  },
+  "SF": {
+   "nombre": "Clave de unidad autorizada del almacén general de depósito",
+   "niveles": "G"
+  },
+  "SH": {
+   "nombre": "Autorización del SAT",
+   "niveles": "GP"
+  },
+  "SM": {
+   "nombre": "Excepción de la declaración de marbetes",
+   "niveles": "P"
+  },
+  "SO": {
+   "nombre": "Socio Comercial Certificado",
+   "niveles": "G"
+  },
+  "TA": {
+   "nombre": "Régimen de transición alternativo",
+   "niveles": "P"
+  },
+  "TB": {
+   "nombre": "Tránsito interno por aduanas y mercancías específicas",
+   "niveles": "PG"
+  },
+  "TC": {
+   "nombre": "Correlación de las fracciones arancelarias",
+   "niveles": "P"
+  },
+  "TD": {
+   "nombre": "Tipo de desistimiento y retorno",
+   "niveles": "G"
+  },
+  "TI": {
+   "nombre": "Tránsito interfronterizo",
+   "niveles": "G"
+  },
+  "TL": {
+   "nombre": "Mercancía originaria al amparo de Tratados de Libre Comercio",
+   "niveles": "P"
+  },
+  "TM": {
+   "nombre": "Tránsito internacional",
+   "niveles": "G"
+  },
+  "TR": {
+   "nombre": "Traspaso de mercancías en depósito fiscal",
+   "niveles": "G"
+  },
+  "UP": {
+   "nombre": "Unidades prototipo",
+   "niveles": "G"
+  },
+  "VC": {
+   "nombre": "Importación definitiva de vehículos usados en el Estado de Chihuahua",
+   "niveles": "G"
+  },
+  "VF": {
+   "nombre": "Importación definitiva de vehículos usados a la franja o región fronteriza norte",
+   "niveles": "G"
+  },
+  "VJ": {
+   "nombre": "Fronterización de vehículos",
+   "niveles": "G"
+  },
+  "VN": {
+   "nombre": "Importación definitiva de vehículos nuevos",
+   "niveles": "G"
+  },
+  "VU": {
+   "nombre": "Importación definitiva de vehículos usados",
+   "niveles": "G"
+  },
+  "VT": {
+   "nombre": "Importación de autobuses, camiones y tractocamiones usados para el transporte de personas y mercancías",
+   "niveles": "P"
+  },
+  "V2": {
+   "nombre": "Transferencia de mercancías importadas con cuenta aduanera",
+   "niveles": "G"
+  },
+  "V3": {
+   "nombre": "Extracción de depósito fiscal de bienes para su retorno o exportación virtual (IA)",
+   "niveles": "G"
+  },
+  "V4": {
+   "nombre": "Retorno virtual derivado de la constancia de transferencia de mercancías",
+   "niveles": "G"
+  },
+  "V5": {
+   "nombre": "Transferencias de mercancías de empresas certificadas a residentes",
+   "niveles": "G"
+  },
+  "V6": {
+   "nombre": "Transferencias de mercancías sujetas a cupo",
+   "niveles": "G"
+  },
+  "V7": {
+   "nombre": "Transferencias del sector azucarero",
+   "niveles": "G"
+  },
+  "V8": {
+   "nombre": "Transferencias de mercancías extranjeras, nacionales y nacionalizadas de tiendas libres de impuestos (Duty Free)",
+   "niveles": "G"
+  },
+  "V9": {
+   "nombre": "Transferencias de mercancías por donación",
+   "niveles": "G"
+  },
+  "XP": {
+   "nombre": "Excepción al cumplimiento de regulaciones y restricciones no arancelarias",
+   "niveles": "P"
+  },
+  "AL": {
+   "nombre": "Mercancía originaria",
+   "niveles": "P"
+  },
+  "AO": {
+   "nombre": "Agencia Aduanal",
+   "niveles": "G"
+  },
+  "AP": {
+   "nombre": "Aplica pago virtual",
+   "niveles": "G"
+  },
+  "BB": {
+   "nombre": "Exportación definitiva y",
+   "niveles": "G"
+  },
+  "BR": {
+   "nombre": "Exportación temporal de",
+   "niveles": "G"
+  },
+  "B2": {
+   "nombre": "Bienes del artículo 2 de la",
+   "niveles": "P"
+  },
+  "C5": {
+   "nombre": "Depósito fiscal para la",
+   "niveles": "G"
+  },
+  "DA": {
+   "nombre": "Despacho anticipado",
+   "niveles": "G"
+  },
+  "DC": {
+   "nombre": "Clasificación del cupo",
+   "niveles": "P"
+  },
+  "DU": {
+   "nombre": "Operaciones sujetas a los",
+   "niveles": "P"
+  },
+  "EI": {
+   "nombre": "Autorización de depósito",
+   "niveles": "G"
+  },
+  "EM": {
+   "nombre": "Empresa de mensajería y",
+   "niveles": "G"
+  },
+  "EN": {
+   "nombre": "No aplicación de la Norma",
+   "niveles": "P"
+  },
+  "MC": {
+   "nombre": "Marca",
+   "niveles": "P"
+  },
+  "MS": {
+   "nombre": "Modalidad de servicios de",
+   "niveles": "G"
+  },
+  "MT": {
+   "nombre": "Monto total del valor en",
+   "niveles": "G"
+  },
+  "MV": {
+   "nombre": "Año-modelo del vehículo",
+   "niveles": "P"
+  },
+  "M7": {
+   "nombre": "Opinión favorable de la SE",
+   "niveles": "G"
+  },
+  "NA": {
+   "nombre": "Mercancías con preferencia Indicar las mercancías señaladas Clave del acuerdo suscrito País parte del acuerdo No asentar datos",
+   "niveles": "P"
+  },
+  "NE": {
+   "nombre": "Excepción de cumplir con el",
+   "niveles": "P"
+  },
+  "PA": {
+   "nombre": "Cumplimiento de la Norma",
+   "niveles": "P"
+  },
+  "ST": {
+   "nombre": "Operaciones sujetas al",
+   "niveles": "G"
+  },
+  "SU": {
+   "nombre": "Operaciones sujetas a los",
+   "niveles": "G"
+  },
+  "TU": {
+   "nombre": "Transferencia de",
+   "niveles": "G"
+  },
+  "TV": {
+   "nombre": "Total de mercancía extraída",
+   "niveles": "P"
+  },
+  "UM": {
+   "nombre": "Uso de la mercancía",
+   "niveles": "P"
+  },
+  "V1": {
+   "nombre": "Transferencias de",
+   "niveles": "G"
+  },
+  "XL": {
+   "nombre": "Presentación de mercancía",
+   "niveles": "G"
+  },
+  "XV": {
+   "nombre": "Exportación de vehículos de",
+   "niveles": "G"
+  },
+  "ZC": {
+   "nombre": "Contenido de azúcar",
+   "niveles": "P"
+  },
+  "ZL": {
+   "nombre": "Acreditación ante la",
+   "niveles": "GP"
+  }
+ },
+ "contenedores": {
+  "1": "Contenedor estándar 20' (standard container 20')",
+  "2": "Contenedor estándar 40' (standard container 40')",
+  "3": "Contenedor estándar de cubo alto 40' (high cube standard container 40')",
+  "4": "Contenedor tapa dura 20’ (hardtop container 20')",
+  "5": "Contenedor tapa dura 40’ (hardtop container 40')",
+  "6": "Contenedor tapa abierta 20’ (open top container 20')",
+  "7": "Contenedor tapa abierta 40' (open top container 40')",
+  "8": "Flat 20' (flat 20')",
+  "9": "Flat 40' (flat 40')",
+  "10": "Plataforma 20' (platform 20')",
+  "11": "Plataforma 40' (platform 40')",
+  "12": "Contenedor ventilado 20’ (ventilated container 20')",
+  "13": "Contenedor térmico 20' (insulated container 20')",
+  "14": "Contenedor térmico 40' (insulated container 40')",
+  "15": "Contenedor refrigerante 20’ (refrigerated container 20')",
+  "16": "Contenedor refrigerante 40’ (refrigerated container 40')",
+  "17": "Contenedor refrigerante cubo alto 40’ (high cube refrigerated container 40')",
+  "18": "Contenedor carga a granel 20’ (bulk container 20')",
+  "19": "Contenedor tipo tanque 20’ (tank container 20')",
+  "20": "Contenedor estándar 45' (standard container 45')",
+  "21": "Contenedor estándar 48' (standard container 48')",
+  "22": "Contenedor estándar 53' (standard container 53')",
+  "23": "Contenedor estándar 8' (standard container 8')",
+  "24": "Contenedor estándar 10' (standard container 10')",
+  "25": "Contenedor estándar de cubo alto 45’ (high cube standard container 45’)",
+  "26": "Semirremolque con racks para envases de bebidas",
+  "27": "Semirremolque cuello de ganso",
+  "28": "Semirremolque tolva cubierto",
+  "29": "Semirremolque tolva (abierto)",
+  "30": "Auto-tolva cubierto/descarga neumática",
+  "31": "Semirremolque chasis",
+  "32": "Semirremolque autocargable (con sistema de elevación)",
+  "33": "Semirremolque con temperatura controlada",
+  "34": "Semirremolque corto trasero",
+  "35": "Semirremolque de cama baja",
+  "36": "Plataforma de 28’",
+  "37": "Plataforma de 45’",
+  "38": "Plataforma de 48’",
+  "39": "Semirremolque para transporte de caballos",
+  "40": "Semirremolque para transporte de ganado",
+  "41": "Semirremolque tanque (líquidos)/sin calefacción/sin aislar",
+  "42": "Semirremolque tanque (líquidos)/con calefacción/sin aislar",
+  "43": "Semirremolque tanque (líquidos)/sin calefacción/aislado",
+  "44": "Semirremolque tanque (líquidos)/con calefacción/aislado",
+  "45": "Semirremolque tanque (gas)/sin calefacción/sin aislar",
+  "46": "Semirremolque tanque (gas)/con calefacción/sin aislar",
+  "47": "Semirremolque tanque (gas)/sin calefacción/aislado",
+  "48": "Semirremolque tanque (gas)/con calefacción/aislado",
+  "49": "Semirremolque tanque (químicos)/sin calefacción/sin aislar",
+  "50": "Semirremolque tanque (químicos)/con calefacción/sin aislar",
+  "51": "Semirremolque tanque (químicos)/sin calefacción/aislado",
+  "52": "Semirremolque tanque (químicos)/con calefacción/aislado",
+  "53": "Semirremolque góndola-cerrada",
+  "54": "Semirremolque góndola-abierta",
+  "55": "Semirremolque tipo caja cerrada 48’",
+  "56": "Semirremolque tipo caja cerrada 53’",
+  "57": "Semirremolque tipo caja refrigerada 48’",
+  "58": "Semirremolque tipo caja refrigerada 53’",
+  "59": "Doble semirremolque",
+  "60": "Otros",
+  "61": "Tanque 20’",
+  "62": "Tanque 40’",
+  "63": "Carro de ferrocarril",
+  "64": "High cube 20'",
+  "65": "Automóvil",
+  "66": "Camión unitario de dos ejes",
+  "67": "Camión unitario de tres ejes",
+  "68": "Vehículos con capacidad de carga de hasta 3.5 toneladas",
+  "69": "Tractocamión"
+ },
+ "metodosValoracion": {
+  "0": "Valor comercial (clave usada solo a la exportación)",
+  "1": "Valor de transacción de las mercancías",
+  "2": "Valor de transacción de mercancías idénticas",
+  "3": "Valor de transacción de mercancías similares",
+  "4": "Valor de precio unitario de venta",
+  "5": "Valor reconstruido",
+  "6": "Último recurso"
+ },
+ "contribuciones": {
+  "1": {
+   "nombre": "Derecho de trámite aduanero",
+   "abreviatura": "DTA",
+   "nivel": "G/C"
+  },
+  "2": {
+   "nombre": "Cuotas compensatorias",
+   "abreviatura": "C.C.",
+   "nivel": "P"
+  },
+  "3": {
+   "nombre": "Impuesto al Valor Agregado",
+   "abreviatura": "IVA",
+   "nivel": "P"
+  },
+  "4": {
+   "nombre": "Impuesto sobre Automóviles Nuevos",
+   "abreviatura": "ISAN",
+   "nivel": "P"
+  },
+  "6": {
+   "nombre": "Impuesto General de Importación/Exportación",
+   "abreviatura": "IGI/IGE",
+   "nivel": "P"
+  },
+  "7": {
+   "nombre": "Recargos",
+   "abreviatura": "REC.",
+   "nivel": "G"
+  },
+  "9": {
+   "nombre": "Otros",
+   "abreviatura": "OTROS",
+   "nivel": "P/G"
+  },
+  "11": {
+   "nombre": "Multas",
+   "abreviatura": "MULT.",
+   "nivel": "G"
+  },
+  "12": {
+   "nombre": "Contribuciones por aplicación del Artículo 2.5 del T-MEC",
+   "abreviatura": "2.5",
+   "nivel": "P/C"
+  },
+  "13": {
+   "nombre": "Recargos por aplicación del Artículo 2.5 del T-MEC",
+   "abreviatura": "RT",
+   "nivel": "G/C"
+  },
+  "15": {
+   "nombre": "Prevalidación",
+   "abreviatura": "PRV",
+   "nivel": "G"
+  },
+  "16": {
+   "nombre": "Contribuciones por aplicación de los artículos 14 del Anexo III de la Decisión, 15 del Anexo I del TLCAELC y del ACC",
+   "abreviatura": "EUR",
+   "nivel": "P/C"
+  },
+  "17": {
+   "nombre": "Recargos por aplicación de los artículos 14 del Anexo III de la Decisión, 15 del Anexo I del TLCAELC y del ACC",
+   "abreviatura": "REU",
+   "nivel": "G/C"
+  },
+  "20": {
+   "nombre": "Medida de transición",
+   "abreviatura": "MT",
+   "nivel": "P"
+  },
+  "22": {
+   "nombre": "IEPS.- gasolina, artículo 2 de la Ley del IEPS",
+   "abreviatura": "IEPS",
+   "nivel": "P"
+  },
+  "23": {
+   "nombre": "IVA.- prevalidación artículo 16-A de la Ley Aduanera",
+   "abreviatura": "IVA/PRV",
+   "nivel": "G"
+  },
+  "24": {
+   "nombre": "IEPS.- alcohol, alcohol desnaturalizado y mieles inscristalizables artículo 2, I, B) de la Ley del IEPS",
+   "abreviatura": "2IB",
+   "nivel": "P"
+  },
+  "25": {
+   "nombre": "IEPS. - bebidas alcohólicas artículo 2, I, A) de la Ley del IEPS",
+   "abreviatura": "2IA2",
+   "nivel": "P"
+  },
+  "26": {
+   "nombre": "IEPS. - cerveza artículo 2, I, A) de la Ley del IEPS",
+   "abreviatura": "2IA1",
+   "nivel": "P"
+  },
+  "27": {
+   "nombre": "IEPS.- tabacos labrados artículo 2, I, C) de la Ley del IEPS",
+   "abreviatura": "2IC",
+   "nivel": "P"
+  },
+  "28": {
+   "nombre": "IEPS. - bebidas energetizantes, artículo 2, I, F) de la Ley del IEPS",
+   "abreviatura": "2IF",
+   "nivel": "P"
+  },
+  "29": {
+   "nombre": "IEPS.- bebidas saborizadas artículo 2, I, G) de la Ley del IEPS",
+   "abreviatura": "2IG",
+   "nivel": "P"
+  },
+  "30": {
+   "nombre": "IEPS.- alimentos no básicos con alta densidad calórica artículo 2, I, J) de la Ley del IEPS",
+   "abreviatura": "2IJ",
+   "nivel": "P"
+  },
+  "31": {
+   "nombre": "IEPS. - plaguicidas artículo 2, I, I) de la Ley del IEPS",
+   "abreviatura": "2II",
+   "nivel": "P"
+  },
+  "32": {
+   "nombre": "IEPS.- importación de combustibles fósiles distintos a gasolina y diésel",
+   "abreviatura": "ICF",
+   "nivel": "P"
+  },
+  "33": {
+   "nombre": "IEPS.- diésel, artículo 2 de la Ley del IEPS",
+   "abreviatura": "IEPSDIE",
+   "nivel": "P"
+  },
+  "34": {
+   "nombre": "IEPS.- importación de combustibles no fósiles",
+   "abreviatura": "ICNF",
+   "nivel": "P"
+  },
+  "35": {
+   "nombre": "IEPS.- otros",
+   "abreviatura": "LIEPS",
+   "nivel": "P"
+  },
+  "50": {
+   "nombre": "Diferencia a favor del contribuyente",
+   "abreviatura": "DFC",
+   "nivel": "G"
+  }
+ },
+ "formasPago": {
+  "0": "Efectivo",
+  "2": "Fianza",
+  "4": "Depósito en cuenta aduanera",
+  "5": "Temporal no sujeta a impuestos",
+  "6": "Pendiente de pago",
+  "7": "Cargo a partida presupuestal Gobierno Federal",
+  "8": "Franquicia",
+  "9": "Exento de pago",
+  "12": "Compensación",
+  "13": "Pago ya efectuado",
+  "15": "Cuentas aduaneras de garantía",
+  "16": "Acreditamiento",
+  "18": "Estímulo fiscal",
+  "19": "Otros medios de garantía",
+  "21": "Crédito en IVA e IEPS",
+  "22": "Garantía en IVA e IEPS",
+  "23": "Reducción de multas"
+ },
+ "terminosFacturacion": {
+  "CFR": "Coste y flete (puerto de destino convenido)",
+  "CIF": "Coste, seguro y flete (puerto de destino convenido)",
+  "CPT": "Transporte pagado hasta (el lugar de destino convenido)",
+  "CIP": "Transporte y seguro pagados hasta (lugar de destino convenido)",
+  "DAP": "Entregada en lugar",
+  "DDP": "Entregada derechos pagados (lugar de destino convenido)",
+  "DPU": "Entregada y descargada en el lugar acordado",
+  "EXW": "En fabrica (lugar convenido)",
+  "FCA": "Franco transportista (lugar designado)",
+  "FAS": "Franco al costado del buque (puerto de carga convenido)",
+  "FOB": "Franco a bordo (puerto de carga convenido)"
+ },
+ "destinos": {
+  "1": "Estado de Baja California y parcial de Sonora",
+  "2": "Estado de Baja California Sur",
+  "3": "Estado de Quintana Roo",
+  "5": "Municipio de Salina Cruz, Oaxaca",
+  "6": "Municipio de Cananea, Sonora",
+  "7": "Franja Fronteriza Norte",
+  "8": "Franja Fronteriza Sur, Colindante con Guatemala",
+  "9": "Interior del País",
+  "10": "Municipio de Caborca, Sonora",
+  "11": "Región Fronteriza de Chetumal, en la localidad de Chetumal, en el Municipio de Othón P. Blanco, Quintana Roo",
+  "12": "Zona libre de Chetumal, en el municipio de Othón P. Blanco, estado de Quintana Roo"
+ },
+ "tiposTasa": {
+  "1": "Porcentual",
+  "2": "Específico",
+  "3": "Cuota mínima (DTA)",
+  "4": "Cuota fija",
+  "5": "Tasa de descuento sobre ad valorem",
+  "6": "Factor de aplicación sobre TIGIE",
+  "7": "Al millar (DTA)",
+  "8": "Tasa de descuento sobre el arancel específico",
+  "9": "Tasa específica sobre precios de referencia",
+  "10": "Tasa específica sobre precios de referencia con UM"
+ }
+}
