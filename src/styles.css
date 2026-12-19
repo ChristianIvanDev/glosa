@@ -211,12 +211,12 @@ button { font: inherit; color: inherit; }
   gap: 20px;
   padding: 20px 24px;
   border: 1px solid var(--borde);
-  border-left: 6px solid var(--bien);
   border-radius: var(--radio);
   background: var(--superficie);
 }
-.veredicto--errores { border-left-color: var(--error); }
-.veredicto--avisos { border-left-color: var(--aviso); }
+.veredicto--errores { border-color: var(--error-borde); background: color-mix(in srgb, var(--error-suave) 45%, var(--superficie)); }
+.veredicto--avisos { border-color: var(--aviso-borde); background: color-mix(in srgb, var(--aviso-suave) 45%, var(--superficie)); }
+.veredicto--limpio { background: color-mix(in srgb, var(--bien-suave) 45%, var(--superficie)); }
 .veredicto h2 { margin: 0; font-size: clamp(1.4rem, 3vw, 1.9rem); letter-spacing: -0.025em; line-height: 1.15; }
 .veredicto--errores h2 { color: var(--error); }
 .veredicto--limpio h2 { color: var(--bien); }
@@ -313,14 +313,12 @@ button { font: inherit; color: inherit; }
   gap: 3px;
   padding: 12px 14px;
   border: 1px solid var(--borde);
-  border-left: 4px solid var(--error);
   border-radius: 12px;
   background: var(--superficie);
   text-align: left;
   cursor: pointer;
   transition: border-color 150ms ease;
 }
-.hallazgo--aviso { border-left-color: var(--aviso); }
 .hallazgo:hover { border-color: var(--borde-fuerte); }
 .hallazgo--elegido { border-color: var(--marca); box-shadow: 0 0 0 1px var(--marca); }
 .hallazgo__donde { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--tenue); font-variant-numeric: tabular-nums; }
