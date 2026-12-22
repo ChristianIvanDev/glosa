@@ -52,7 +52,7 @@ export function App() {
     <div className="pagina">
       <header className="cabecera">
         <button type="button" className="marca" onClick={() => setRevision(null)} aria-label="Glosa, volver al inicio">
-          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--marca)" /><path d="M9 10h14M9 16h9M9 22h6" stroke="var(--sobre-marca)" strokeWidth="2.4" strokeLinecap="round" /><path d="m18.5 22 2.6 2.6 5-5.6" stroke="var(--acento)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" fill="none" /></svg>
+          <img className="marca__logo" src="favicon.svg" alt="" width="34" height="34" />
           <span>Glosa</span>
         </button>
         {revision && (

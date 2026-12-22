@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Glosa
 
 **Revisa el archivo de validación de pedimentos (el «archivo M») antes de mandarlo a validar.**
